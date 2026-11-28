@@ -1,16 +1,16 @@
 {
  "store_version": 1,
- "generated": "2026-11-27T16:39:15Z",
+ "generated": "2026-11-28T19:43:45Z",
  "apps": [
   {
    "package": "com.codestark.novalauncher",
    "name": "Nova Launcher",
-   "version_code": 57,
-   "version_name": "3.54",
+   "version_code": 58,
+   "version_name": "3.55",
    "apk_url": "https://drive.usercontent.google.com/download?id=127yn9h8FcBejsk6OZLImFEsGyVpNJCIp&export=download&confirm=t",
-   "size_bytes": 35718886,
-   "sha256": "b25c14860f41edecea0d54311875a70adb5cb615bfa8386f5319a53f13cc684d",
-   "whats_new": "New in 3.54 \u2014 Bank sync: your Launcher now sees your real bank. Connect My Bank linked Plaid to Nova in chat \u2014 now the phone gets the numbers too. Nova in chat publishes a small balance snapshot about every half hour (your bank balance plus what you've spent on entertainment this week), and the Launcher fetches it: My Balance runs on a verified bank balance, stamped with the snapshot's own time so its age is always honest, and money decisions only trust it while it's fresh. The Entertainment card folds in the bank's view too \u2014 if the bank saw entertainment spending Nova didn't buy for you, the week's spent goes up (never down) and the card says how much came from your bank. Ask \"what's my bank balance\" at the hub or in Talk and she answers from the snapshot with its age. One setup step: Nova in chat gives you a sync code \u2014 paste it once into the Bank sync code box in My Balance and tap Save. No code, no change: everything works exactly as 3.53.",
+   "size_bytes": 35731174,
+   "sha256": "1a17d377085824cf0f3c47d4f6c31519752795bb0800d94d2aa463a5b85794ad",
+   "whats_new": "New in 3.55 \u2014 Discord Backup: your phone can now hold Nova's Discord slash commands when the PC is down. Open Discord Backup in Nova Tools, paste the Discord bot token once, flip it on, and this phone answers /nova, /promo, and /live itself \u2014 Nova thinks right here on the phone with your Gemini key, no PC and no server in the middle. Only your own commands get answers; anyone else gets one short polite line. Promo and live posts are copy-only for now (no flyer while Studio is offline). If you never turn it on, everything works exactly as 3.54.",
    "category": "Foundation",
    "required": true
   },
