@@ -1,6 +1,6 @@
 {
  "store_version": 1,
- "generated": "2026-11-28T19:43:45Z",
+ "generated": "2026-12-04T07:01:00Z",
  "apps": [
   {
    "package": "com.codestark.novalauncher",
@@ -168,6 +168,18 @@
    "sha256": "cc53a515ad0b1a07e3a6505307ecf75563da72e0f88ec885e8d4bc5d65b04495",
    "whats_new": "New in 1.1 \u2014 key borrowing hardened. The borrow itself was built right in 1.0, but a borrowed key was cached once and kept forever \u2014 if the key ever changed in the Launcher, this app would have kept using the old copy and failed without saying why. Now a borrowed key refreshes from the Launcher on every session, a key you paste here yourself still wins, and if borrowing ever fails, the failure line says exactly that with the plain reason \u2014 never a quota claim Google didn't make. (For the record: the quota error you heard earlier today came from the Launcher itself, and Launcher 3.51 rebuilds that walk \u2014 this app never made that call.)",
    "category": "Wellness",
+   "required": false
+  },
+  {
+   "package": "com.codestark.novakeyboard",
+   "name": "Nova Keyboard",
+   "version_code": 1,
+   "version_name": "1.0",
+   "apk_url": "https://drive.usercontent.google.com/download?id=1Na9ORPipqmTsTiQ6Axpsn7vUWYSE8bEo&export=download&confirm=t",
+   "size_bytes": 76453092,
+   "sha256": "5f9afdfbf6743945423ab6bd7cd7525ce69d6e6dd2ae06280e473dd48a34d7ad",
+   "whats_new": "First release: a custom keyboard with three typing modes \u2014 Standard, Touch, and Direct, which types the instant your finger lands. Dictation runs Whisper on the device itself: tap Mic, talk, tap Mic again, and say \"new line\" for a newline. No account, and nothing leaves the phone.",
+   "category": "Foundation",
    "required": false
   }
  ]
